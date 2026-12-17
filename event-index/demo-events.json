@@ -1,0 +1,33 @@
+{
+  "data": {
+    "blockchain": {
+      "avm_events": {
+        "edges": [
+          {
+            "node": {
+              "chain_order": "00a",
+              "block_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "tx_hash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "lt": "123",
+              "time": 1797425963,
+              "seq": 0,
+              "kind": "EXTERNAL",
+              "event_class": "11220642207492267559",
+              "event_name": "wallet.callback",
+              "src_dapp_id": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+              "src_account": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+              "topics": [],
+              "fields": [
+                {
+                  "name": "status_code",
+                  "type": "u64",
+                  "value": "0"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+query AVMEventIndexSnapshot {
+  blockchain {
+    avm_events(last: 5) {
+      edges {
+        node {
+          chain_order
+          block_id
+          tx_hash
+          lt
+          time
+          seq
+          kind
+          event_class
+          event_name
+          src_dapp_id
+          src_account
+          topics
+          fields { name type value }
+        }
+      }
+    }
+  }
+}

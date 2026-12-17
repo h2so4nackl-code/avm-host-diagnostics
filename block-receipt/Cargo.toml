@@ -1,0 +1,20 @@
+[package]
+name = "avm-block-receipt"
+version = "5.0.0"
+edition = "2021"
+rust-version = "1.98.0"
+publish = false
+
+[dependencies]
+avm-block = { git = "https://github.com/gosh-sh/avm-sdk", rev = "54ec233286adc07a53f33545bb41cd3f2a5305f2" }
+avm-config = { git = "https://github.com/gosh-sh/avm-sdk", rev = "54ec233286adc07a53f33545bb41cd3f2a5305f2" }
+avm-canonical = { git = "https://github.com/gosh-sh/avm-sdk", rev = "54ec233286adc07a53f33545bb41cd3f2a5305f2" }
+avm-event-capnp-codec = { git = "https://github.com/gosh-sh/avm-sdk", rev = "54ec233286adc07a53f33545bb41cd3f2a5305f2" }
+avm-message-codec = { git = "https://github.com/gosh-sh/avm-sdk", rev = "54ec233286adc07a53f33545bb41cd3f2a5305f2" }
+proof-data = { git = "https://github.com/gosh-sh/avm-sdk", rev = "54ec233286adc07a53f33545bb41cd3f2a5305f2" }
+base64 = "0.22.1"
+ruzstd = "0.8.1"
+serde_json = "1"
+sha2 = "0.10.8"
+
+serde = { version = "1", features = ["derive"] }
